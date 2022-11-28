@@ -19,10 +19,13 @@ También tenemos nuestro [repositorio de GitHub](https://github.com/WPES/spain-t
 Las reuniones son cada segundo y cuarto lunes a las 18h, y encontrarás el enlace de la reunión en nuestro canal de Slack.
 
 ## Representantes de este equipo
-[David Pérez](https://profiles.wordpress.org/davidperez/).
-[Francisco Torres](https://profiles.wordpress.org/frantorres/).
-[Luis Ruiz](https://profiles.wordpress.org/lruizcode/).
-[Paco Marchante](https://profiles.wordpress.org/pacomarchante/).
+[David Pérez](https://profiles.wordpress.org/davidperez/)
+
+[Francisco Torres](https://profiles.wordpress.org/frantorres/)
+
+[Luis Ruiz](https://profiles.wordpress.org/lruizcode/)
+
+[Paco Marchante](https://profiles.wordpress.org/pacomarchante/)
 
 ## Documentación útil del equipo de plugins
 [Plugins HandBook](https://developer.wordpress.org/plugins/).
